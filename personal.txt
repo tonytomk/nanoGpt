@@ -1,0 +1,39 @@
+TONY TOM K
+📞 +91 9035118258 | 📧 tony.tom.k@gmail.com | 📍 Bangalore, India
+💼 LinkedIn: [Add your profile] | 🌐 GitHub/Portfolio: [Optional]
+PROFESSIONAL SUMMARY
+Results-driven Staff Software Engineer with over 13 years of experience in architecting and developing enterprise software solutions. Proven expertise in backend and frontend development using .NET, Vue 3, Kubernetes, and PostgreSQL. Strong focus on solving complex business problems through scalable design, robust architecture, and efficient code.
+CORE COMPETENCIES
+**Languages & Frameworks:** C#, .NET, JavaScript, TypeScript, Vue 3, Composition API
+**Cloud & DevOps:** Docker, Kubernetes, CI/CD, Helm, Git
+**Databases:** PostgreSQL, SQL Server
+**Architecture:** Microservices, Web APIs, Legacy to Web App Migration
+**Tools & Platforms:** Azure DevOps, Ardia Platform, Xcalibur, TraceFinder
+**Domain Expertise:** Mass Spectrometry, Chromatography, Scientific Applications
+PROFESSIONAL EXPERIENCE
+Thermo Fisher Scientific – Bangalore, India
+Staff Software Engineer (Dec 2015 – Present)
+•	- Led end-to-end software lifecycle management within the Chromatography and Mass Spectrometry Division (CMD).
+•	- Engineered backend services using .NET Core and PostgreSQL, and frontend components using Vue 3 with Composition API.
+•	- Key contributor to the Ardia Platform migration initiative, transforming legacy desktop applications into containerized web-based applications deployed in Kubernetes.
+•	- Built CI/CD pipelines for automated deployment using Docker, Helm, and GitHub Actions/Azure DevOps.
+•	- Actively contributed to applications including TraceFinder and Xcalibur, improving performance and usability.
+Infosys Technologies Limited – Bangalore, India
+Senior Systems Engineer (Dec 2013 – Dec 2015)
+•	- Delivered critical features in the Accounts Payable system, overseeing development, testing, and production support.
+•	- Collaborated with cross-functional teams to implement scalable and maintainable components in .NET and SQL Server.
+Hobitute – Bangalore, India
+.NET Developer (Sep 2013 – Dec 2013)
+•	- Developed full-stack eCommerce features using ASP.NET and SQL Server.
+•	- Engaged in feature implementation, UI development, and performance tuning.
+Baryons Software Solutions – Bangalore, India
+Associate Software Developer (Jun 2011 – Sep 2013)
+•	- Developed web-based solutions using Microsoft technologies for clients in various domains.
+•	- Involved in client communication, requirement analysis, and agile-based delivery.
+EDUCATION
+Bachelor of Technology (B.Tech), Computer Science
+NSS College of Engineering, Calicut University – Kerala | 2010
+CERTIFICATIONS & TRAINING
+- Microsoft Certified: Azure Developer Associate *(add if applicable)*
+- Kubernetes for Developers *(Coursera/Udemy, etc.)*
+- [List other relevant certs or internal trainings]q
